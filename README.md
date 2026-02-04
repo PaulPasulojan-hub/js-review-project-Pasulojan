@@ -1,3 +1,3 @@
 # Paul Adrille JAVA RICE SCRIPTS!
 javascripts!
-paul paul test
+paul java rice java script
